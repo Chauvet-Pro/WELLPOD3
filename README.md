@@ -2,6 +2,9 @@
 
 ## Software Versions
 
+[V1.00.003 - WELL POD 3](https://github.com/Chauvet-Pro/WELLPOD3/blob/dc46350dbc7e76a451d253b1be15f2edf582610d/firmware/V1.00.003.zip)
+- Activates NFC functions and updates display to new Chauvet standards
+
 [V1.1 - WELL POD 3](https://github.com/Chauvet-Pro/WELLPOD3/blob/f33704ab515cd3eb35bbb6347b044bff9ded257e/firmware/V1.1.zip)
 - Fixes minor RDM issues
 - Improves battery runtime to align with all runtime presets
